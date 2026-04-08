@@ -77,3 +77,14 @@ Purpose: Check which genes are significantly more expressed in serum vs BHI<br>
 If time is available:<br>
 eggNOGmapper: Helps interpret which pathway a gene of interest belongs to<br>
 TN-seq: Answers which genes does _E. faecium E745_ actually need to survive in serum. A upregulated gene that is knocked out could still mean that the bacteria survives. Paper identified pyrK_2, pyrF, purD, purH and manY_2<br>
+
+
+***
+
+### Results
+
+### Discussion
+
+***
+
+### Log
