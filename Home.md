@@ -88,4 +88,4 @@ TN-seq: Answers which genes does _E. faecium E745_ actually need to survive in s
 ## Log
 
 ### 2026-04-08
-- Edited README.md
+- Edited README.md with help of AI (Diagram and directory structure)
