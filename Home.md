@@ -4,8 +4,6 @@
 # Project Plan - Paper 1 Zhang et al. BMC Genomics (2017) 18:893<br>
 DOI: 10.1186/s12864-017-4299-9<br>
 Aim: Reproduce core analyses in the paper<br>
-Diagram made with help of AI <br>
-<img width="830" height="1198" alt="bild" src="https://github.com/user-attachments/assets/f825b147-136b-465b-a736-6e90e78b4ae6" />
 
 **Before analyses<br>**
 Setup directory structure<br>
