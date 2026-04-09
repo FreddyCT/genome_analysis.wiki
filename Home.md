@@ -111,7 +111,7 @@ TN-seq: Answers which genes does _E. faecium E745_ actually need to survive in s
 - Edited README.md with help of AI (Diagram and directory structure)
 
 ### 2026-04-10
-- Set up directory structure, made symbolic links for DNA (PacBio) and RNA. 
+- Set up directory structure, copied over metadata, made symbolic links for DNA (PacBio) and RNA. 
 ```
 ln -s /proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/genomics_data/PacBio/*.fastq.gz ~/genome_analysis/data/raw_data/DNA
 ln -s /proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/transcriptomics_data/RNA-Seq_BH/raw/*.fastq.gz .
