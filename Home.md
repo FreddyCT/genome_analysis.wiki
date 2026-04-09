@@ -15,17 +15,20 @@ Find meta-data<br>
 Software: Canu (Check student manual for settings(4 cores etc.)<br>
 Input: .fastq.gz<br>
 Output: .fasta<br>
-Purpose: Assemble genome
+Time: ~2.5h (4 cores)<br>
+Purpose: Assemble genome<br>
 
 * **Quality Control before and after trimming (RNA-seq, short-reads, Illumina)(Serum + BHI)<br>**
 Software: FastQC<br>
 Input: Raw .fastq.gz files<br>
+Time: ~10m <br>
 Output: HTML QC Report<br>
 
 * **Trimming<br>**
 Software: Trimmomatic<br>
 Input: Raw .fastq.gz<br>
 Output: Trimmed .fastq.gz<br>
+Time: ~50m per file (1 core)<br>
 Purpose: Remove adapters/Trim and crop data<br>
 
 > Deadline 28/4 Assembly Evaluation and annotation<br>
@@ -33,24 +36,29 @@ Purpose: Remove adapters/Trim and crop data<br>
 Software: QUAST or/and MUMmerplot<br>
 Input: Assembled .fasta and reference genome .fasta<br>
 Output: Statistics report (quast) and dot-plot (mummerplot)<br>
+Time: QUAST ~15m (1 core), MUMmerplot ~5min(1 core)<br>
 Purpose: Assess how good the assembly is<br>
 
 * **Annotation<br>**
 Software: Prokka<br>
 Input: Assembled .fasta<br>
 Output: annotated .fast and .gff (Can be viewed in IGV or Artemis)<br>
+Time: ~5 min (1 core) <br>
+Purpose: Annotation of genome<br>
 
 > Deadline 11/5 Synteny comparision with closely related genome + RNA-mapping/RNA-seq alignment<br>
 * **Synteny<br>**
 Software: BLAST, Artemis Comparision Tool (ACT) (Find related genome > BLAST to compare assembled genome + related genome > ACT)<br>
 Input: Assembled and closely related genome .fasta<br>
 Output: BLAST comparision file and synteny visualisation in ACT<br>
+Time: - fast <br>
 Purpose: Identify genomic rearrangements, indels<br>
 
 * **RNA-mapping<br>**
 Software: BWA + SAMtools<br>
 Input: Assembled .fasta + trimmed RNA-seq .fastq.gz (Serum + BHI)<br>
 Output: Sorted .bam files<br>
+Time: Paired-end reads ~ 30min (1 core), Single reads ~15min (1 core)<br>
 Purpose: Map RNA-seq reads to assembled genome and find out where each read comes from. BWA output piped into SAMtools and produces .bam to avoid huge large SAM files<br>
 
 Note to self: Can use IGV to check if reads pile up on genes as expected as a sanity check(BAM files + .gff annotation)<br>
@@ -60,12 +68,14 @@ Note to self: Can use IGV to check if reads pile up on genes as expected as a sa
 Software: HTSeq<br>
 Input: Sorted .bam files + Prokka .gff annotation<br>
 Output: .txt count table<br>
+Time: Paired-end ~2-7 h(1 core), single read ~10min (1 core)<br>
 Purpose: How many reads map to different genomic features (i. e. genes)<br>
 
 * **Differential Expression (DE)<br>**
 Software: DESeq2 (R)<br>
 Input: .txt count table + sample meta data<br>
 Output: plots, DE gene table .csv<br>
+Time: - 
 Purpose: Check which genes are significantly more expressed in serum vs BHI<br>
 
 
