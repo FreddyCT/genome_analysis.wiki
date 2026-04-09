@@ -4,6 +4,13 @@
 # Project Plan - Paper 1 Zhang et al. BMC Genomics (2017) 18:893<br>
 DOI: 10.1186/s12864-017-4299-9<br>
 Aim: Reproduce core analyses in the paper<br>
+Focus on <br>
+1. Assembling the *E. faecium* E745 genome from PacBio long reads<br>
+2. Annotating the assembled genome<br>
+3. Synteny comparison <br>
+4. Identifying differentially expressed genes between growth in human serum and rich medium (BHI) using RNA-Seq<br>
+
+
 
 **Before analyses<br>**
 Setup directory structure<br>
