@@ -3,11 +3,11 @@
 
 # Project Plan - Paper 1 Zhang et al. BMC Genomics (2017) 18:893<br>
 DOI: 10.1186/s12864-017-4299-9<br>
-Aim: Reproduce core analyses in the paper<br>
-Focus on <br>
+Aim: The aim of this project is to reproduce the core analyses of Zhang et al. 2017. The study investigates how *Enterococcus faecium* E745 survives and grows in human blood during bloodstream infections. 
+This project will focus on: <br>
 1. Assembling the *E. faecium* E745 genome from PacBio long reads<br>
 2. Annotating the assembled genome<br>
-3. Synteny comparison <br>
+3. Performing synteny analysis <br>
 4. Identifying differentially expressed genes between growth in human serum and rich medium (BHI) using RNA-Seq<br>
 
 
