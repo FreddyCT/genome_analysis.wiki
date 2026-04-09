@@ -17,7 +17,7 @@ This project will focus on: <br>
 **Before analyses<br>**
 Setup directory structure<br>
 Find meta-data<br>
-Set-up softlinks<br>
+Set-up symbolic links<br>
 
 **Basic Analyses**
 > Deadline 15/4 - Genome assembly with Pacbio Reads + RNA-Seq reads preprocessing (QC-before > trimming > QC-after)
@@ -109,3 +109,11 @@ TN-seq: Answers which genes does _E. faecium E745_ actually need to survive in s
 
 ### 2026-04-08
 - Edited README.md with help of AI (Diagram and directory structure)
+
+### 2026-04-10
+- Set up directory structure, made symbolic links for DNA (PacBio) and RNA. 
+```
+ln -s /proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/genomics_data/PacBio/*.fastq.gz ~/genome_analysis/data/raw_data/DNA
+ln -s /proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/transcriptomics_data/RNA-Seq_BH/raw/*.fastq.gz .
+ln -s /proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/transcriptomics_data/RNA-Seq_Serum/raw/*.fastq.gz .
+```
