@@ -11,10 +11,13 @@ Focus on <br>
 4. Identifying differentially expressed genes between growth in human serum and rich medium (BHI) using RNA-Seq<br>
 
 
+***
+
 
 **Before analyses<br>**
 Setup directory structure<br>
 Find meta-data<br>
+Set-up softlinks<br>
 
 **Basic Analyses**
 > Deadline 15/4 - Genome assembly with Pacbio Reads + RNA-Seq reads preprocessing (QC-before > trimming > QC-after)
