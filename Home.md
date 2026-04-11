@@ -117,3 +117,7 @@ ln -s /proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/genomics_data/PacBio/*.
 ln -s /proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/transcriptomics_data/RNA-Seq_BH/raw/*.fastq.gz .
 ln -s /proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/transcriptomics_data/RNA-Seq_Serum/raw/*.fastq.gz .
 ```
+
+### 2026-04-11
+
+- Directory structure editing, wrote canu script and submitted, job 4865014
