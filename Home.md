@@ -15,9 +15,9 @@ This project will focus on: <br>
 
 
 **Before analyses<br>**
-Setup directory structure<br>
-Find meta-data<br>
-Set-up symbolic links<br>
+Setup directory structure $${\color{lightgreen}DONE}$$ <br> 
+Find meta-data $${\color{lightgreen}DONE}$$ <br>
+Set-up symbolic links $${\color{lightgreen}DONE}$$ <br>
 
 **Basic Analyses**
 > Deadline 15/4 - Genome assembly with Pacbio Reads + RNA-Seq reads preprocessing (QC-before > trimming > QC-after)
