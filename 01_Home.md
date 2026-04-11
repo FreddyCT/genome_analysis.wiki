@@ -22,7 +22,7 @@ Set-up symbolic links $${\color{lightgreen}DONE}$$ <br>
 **Basic Analyses**
 > Deadline 15/4 - Genome assembly with Pacbio Reads + RNA-Seq reads preprocessing (QC-before > trimming > QC-after)
 * **Genome Assembly (DNA, long-reads, PacBio)<br>**
-Software: Canu (Check student manual for settings(4 cores etc.)<br>
+Software: Canu (Check student manual for settings(4 cores etc.) $${\color{lightgreen}DONE}$$ <br>
 Input: .fastq.gz<br>
 Output: .fasta<br>
 Time: ~2.5h (4 cores)<br>
@@ -43,7 +43,7 @@ Purpose: Remove adapters/Trim and crop data<br>
 
 > Deadline 28/4 Assembly Evaluation and annotation<br>
 * **Assembly Evaluation<br>**
-Software: QUAST or/and MUMmerplot<br>
+Software: QUAST and MUMmerplot $${\color{lightgreen}DONE}$$ <br>
 Input: Assembled .fasta and reference genome .fasta<br>
 Output: Statistics report (quast) and dot-plot (mummerplot)<br>
 Time: QUAST ~15m (1 core), MUMmerplot ~5min(1 core)<br>
