@@ -55,10 +55,11 @@ Mismatches:           3.88 per 100 kbp
 Indels:               4.45 per 100 kbp
 ```
 
-**Summary: **
+**Summary:**
 Only used reference (CP014529) when running QUAST hence total length is larger (3,135,564 bp vs 2,763,566 bp). To solve could concatenate all ref seq (CP014529–CP014535) but see no reason to why since the chromsome matches the reference length with 99,987%. "Extra" ~370 kbp are the plasmid contigs. Total contigs (9 vs 7 (paper)): tig00000006 is probably an artefact(duplicated region that canu cannot solve) and then we have one extra contig that might be a plasmid that assembled into 2 contigs instead of 1 contig. 
 
 #### MUMmerplot
 <img width="600" height="600" alt="efaecium_vs_reference" src="https://github.com/user-attachments/assets/e290315f-8747-4f3b-87e5-2e00843c5953" />
-**Summary: **
+
+**Summary:**
 The MUMmerplot shows the assembled chromosome (tig00000001) aligning to the reference chromosome (CP014529) in two diagonal segments (purple lines). Possible rearrangement at 1,400,000 bp. Overall high quality assembly.
