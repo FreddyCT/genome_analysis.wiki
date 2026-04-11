@@ -36,3 +36,29 @@ grep ">" ~/genome_analysis/analyses/02_assembly/canu/efaecium_e745.contigs.fasta
 tig00000001 is clearly the chromosome, paper reports 2,765,010 bp. tig00000006 flagged bubble by Canu, possible artefact.
 
 ---
+## Assembly Evaluation (QUAST and MUMmerplot)
+
+#### QUAST
+
+```bash
+cat ~/genome_analysis/analyses/03_assembly_eval/quast/report.txt
+```
+```bash
+Total contigs:        9
+Chromosome length:    2,763,566 bp (reference: 2,765,010 bp)
+Total assembly:       3,135,564 bp
+Genome fraction:      99.987%
+Misassemblies:        0
+N50:                  2,763,566 bp
+GC content:           37.79%
+Mismatches:           3.88 per 100 kbp
+Indels:               4.45 per 100 kbp
+```
+
+**Summary: **
+Only used reference (CP014529) when running QUAST hence total length is larger (3,135,564 bp vs 2,763,566 bp). To solve could concatenate all ref seq (CP014529–CP014535) but see no reason to why since the chromsome matches the reference length with 99,987%. "Extra" ~370 kbp are the plasmid contigs. Total contigs (9 vs 7 (paper)): tig00000006 is probably an artefact(duplicated region that canu cannot solve) and then we have one extra contig that might be a plasmid that assembled into 2 contigs instead of 1 contig. 
+
+#### MUMmerplot
+<img width="600" height="600" alt="efaecium_vs_reference" src="https://github.com/user-attachments/assets/e290315f-8747-4f3b-87e5-2e00843c5953" />
+**Summary: **
+The MUMmerplot shows the assembled chromosome (tig00000001) aligning to the reference chromosome (CP014529) in two diagonal segments (purple lines). Possible rearrangement at 1,400,000 bp. Overall high quality assembly.
