@@ -120,4 +120,4 @@ ln -s /proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/transcriptomics_data/RN
 
 ### 2026-04-11
 
-- Directory structure editing, wrote canu script and submitted, job 4865014
+- Directory structure editing, wrote canu script[(03_assembly.sh)](https://github.com/FreddyCT/genome_analysis/blob/main/code/03_assembly.sh) and submitted, job 4865014
