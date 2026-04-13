@@ -68,6 +68,6 @@ The MUMmerplot shows the assembled chromosome (tig00000001) aligning to the refe
 
 ## Quality Check FastQC(MultiQC) Raw Reads
 
-<img width="700" height="400" alt="fastqc_per_sequence_quality_scores_plot" src="https://github.com/user-attachments/assets/1519add0-7e27-49fd-bda7-f4aea8790086" />
+<img width="800" height="400" alt="fastqc_adapter_content_plot" src="https://github.com/user-attachments/assets/e81a013b-933d-4613-88f7-40ec265eaee5" />
 <br>
-Reads look good, high Phred score(?) Add more after trimming and qc_trim
+From 0-30 bp we have a clean sequence but after 30 bp some reads start to hit adapter sequence and then towards the end nearly half of the reads contain adapter sequence. Remove adapters since they will affect alignment, might be interpreted as real sequence/variant (false results) and generally give lower data quality.
