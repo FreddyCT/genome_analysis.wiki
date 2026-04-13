@@ -63,3 +63,11 @@ Only used reference (CP014529) when running QUAST hence total length is larger (
 
 **Summary:**
 The MUMmerplot shows the assembled chromosome (tig00000001) aligning to the reference chromosome (CP014529) in two diagonal segments (purple lines). Possible rearrangement at 1,400,000 bp. Overall high quality assembly.
+
+---
+
+## Quality Check FastQC(MultiQC) Raw Reads
+
+<img width="700" height="400" alt="fastqc_per_sequence_quality_scores_plot" src="https://github.com/user-attachments/assets/1519add0-7e27-49fd-bda7-f4aea8790086" />
+<br>
+Reads look good, high Phred score(?) Add more after trimming and qc_trim
