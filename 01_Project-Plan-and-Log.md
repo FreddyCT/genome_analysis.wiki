@@ -117,3 +117,7 @@ ln -s /proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/transcriptomics_data/RN
 - Directory structure editing, wrote canu script[(03_assembly.sh)](https://github.com/FreddyCT/genome_analysis/blob/main/code/03_assembly.sh) and submitted, job 4865014
 
 - Assembly done, submitted QUAST and MUMmerplot for assembly evaluation. Interpret the outputs
+
+### 2026-04-13
+
+- 00_qc_raw.sh, 01_trimming.sh, 02_qc_trimmed.sh done. Submitted 00_qc_raw.sh (Job 4875022)
