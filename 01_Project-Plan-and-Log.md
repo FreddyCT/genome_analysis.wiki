@@ -120,4 +120,4 @@ ln -s /proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/transcriptomics_data/RN
 
 ### 2026-04-13
 
-- 00_qc_raw.sh, 01_trimming.sh, 02_qc_trimmed.sh done. Submitted 00_qc_raw.sh (Job 4875022)
+- 00_qc_raw.sh, 01_trimming.sh, 02_qc_trimmed.sh done. Submitted 00_qc_raw.sh (Job 4875022). Submitted 01_trimming.sh (Job 4875102). Report results for qc on raw reads.
