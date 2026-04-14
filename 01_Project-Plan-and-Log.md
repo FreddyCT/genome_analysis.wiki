@@ -29,13 +29,13 @@ Time: ~2.5h (4 cores)<br>
 Purpose: Assemble genome<br>
 
 * **Quality Control before and after trimming (RNA-seq, short-reads, Illumina)(Serum + BHI)<br>**
-Software: FastQC<br>
+Software: FastQC $${\color{lightgreen}DONE}$$ <br>
 Input: Raw .fastq.gz files<br>
 Time: ~10m <br>
 Output: HTML QC Report<br>
 
 * **Trimming<br>**
-Software: Trimmomatic<br>
+Software: Trimmomatic $${\color{lightgreen}DONE}$$ <br>
 Input: Raw .fastq.gz<br>
 Output: Trimmed .fastq.gz<br>
 Time: ~50m per file (1 core)<br>
