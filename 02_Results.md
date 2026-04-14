@@ -11,7 +11,7 @@ grep -c ">" ~/genome_analysis/analyses/02_assembly/canu/efaecium_e745.contigs.fa
 ```
 
 **Summary:**  
-Result from assembly (Canu) gave **9 contigs**, while the paper reported **7 contigs**.
+Result from assembly (Canu) gave **9 contigs**, while the paper reported **15 contigs**.
 
 ---
 
