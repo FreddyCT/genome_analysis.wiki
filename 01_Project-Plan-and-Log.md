@@ -125,3 +125,4 @@ ln -s /proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/transcriptomics_data/RN
 ### 2026-04-14
 - Trimming script failed. Updated code and submitted job (4877498) again. 
 - Updated 06_annotation.sh and submitted job (4877706)
+* Seems like it failed for last sample ERR1797974 (couldn't write so I stopped the job). Might move data to no-backup and rerun only that sample. Also sample ERR1797969 is suspiciously small
