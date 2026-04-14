@@ -127,3 +127,4 @@ ln -s /proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/transcriptomics_data/RN
 - Updated 06_annotation.sh and submitted job (4877706)
 * Seems like it failed for last sample ERR1797974 (couldn't write so I stopped the job). Might move data to no-backup and rerun only that sample. Also sample ERR1797969 is suspiciously small
 * Sample ERR1797969 is now correct. Todo, create folder in nobackup and move trimmed seq to nobackup(except ERR..69 and ERR..74). Redo fastq on ERR1797969 > Trim ERR1797969 and ERR1797974 > move ERR..69 and ERR..74 seq to no backup > create symbolic links > fastq on trimmed sequences 
+* or just redo everything. But split up serum + BHI runs
