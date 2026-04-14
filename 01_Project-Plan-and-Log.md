@@ -130,3 +130,8 @@ ln -s /proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/transcriptomics_data/RN
 * or just redo everything. But split up serum + BHI runs
 * New softlinks created for the serum samples
 * sbatch ~/genome_analysis/code/00_qc_raw.sh. Submitted batch job 4879435.
+* Redoing trimming and saving them in nobackup/chiki/trimmed_data (softlinked)
+```
+ln -s /proj/uppmax2026-1-61/nobackup/chiki/trimmed_data/ \
+    ~/genome_analysis/data/trimmed_data
+```
