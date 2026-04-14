@@ -129,3 +129,4 @@ ln -s /proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/transcriptomics_data/RN
 * Sample ERR1797969 is now correct. Todo, create folder in nobackup and move trimmed seq to nobackup(except ERR..69 and ERR..74). Redo fastq on ERR1797969 > Trim ERR1797969 and ERR1797974 > move ERR..69 and ERR..74 seq to no backup > create symbolic links > fastq on trimmed sequences 
 * or just redo everything. But split up serum + BHI runs
 * New softlinks created for the serum samples
+* sbatch ~/genome_analysis/code/00_qc_raw.sh. Submitted batch job 4879435.
