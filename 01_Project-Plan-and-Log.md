@@ -49,8 +49,8 @@ Output: Statistics report (quast) and dot-plot (mummerplot)<br>
 Time: QUAST ~15m (1 core), MUMmerplot ~5min(1 core)<br>
 Purpose: Assess how good the assembly is<br>
 
-* **Annotation<br>**
-Software: Prokka<br>
+* **Annotation <br>**
+Software: Prokka $${\color{lightgreen}DONE}$$<br>
 Input: Assembled .fasta<br>
 Output: annotated .fast and .gff (Can be viewed in IGV or Artemis)<br>
 Time: ~5 min (1 core) <br>
