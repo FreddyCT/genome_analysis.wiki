@@ -135,3 +135,4 @@ ln -s /proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017/transcriptomics_data/RN
 ln -s /proj/uppmax2026-1-61/nobackup/chiki/trimmed_data/ \
     ~/genome_analysis/data/trimmed_data
 ```
+*Submitted 02_qc_trimmed.sh (job 4888999) for qc after trimming
