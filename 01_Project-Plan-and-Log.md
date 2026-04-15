@@ -5,8 +5,25 @@
 DOI: 10.1186/s12864-017-4299-9<br>
 Aim: The aim of this project is to reproduce the core analyses of Zhang et al. 2017 where the study investigates how *Enterococcus faecium* E745 survives and grows in human blood during bloodstream infections. However, the main aim is to identify differentially expressed genes between two conditions, serum vs BHI medium. To get here to that point we first have to assemble the genome from the raw reads and annotate the assembled genome. Mapping RNA-seq reads from both serum and BHI medium to the annotated genome will also be performed. Afterwards counting how many RNA-seq reads map to each annotated gene will be done and a differential expression analysis can then be made. If time allows I will perform additional analyses for learning reasons which might focus on interpretation on which pathway a gene of interest belongs to using eggNOGmapper and which genes does _E. faecium E745_ actually need to survive in serum (TN-seq). Other analyses might be included as time goes during the project.
 <br>
+<br>
 Data that will be handled are .fastq, .fasta, .bam, tables, plots/figures. Larger files such as .fastq and .bam files will most likely be softlinked as they take up a lot of storage space. According to manual 32GB is available which should be plenty but as a precaution softlinks are preferred.  
-
+<br>
+<br>
+This will be the rough structure of the directory repository for the project. Might change as project goes but updated repository will be in the README.md
+```
+├── README.md
+├── analyses/ <-- Contains outputs from the different analyses
+├── code/  <-- Contains scripts/slurms 
+└── data/
+    ├── metadata/ 
+    │	└──sample_information.csv
+    ├── raw_data/
+    │   ├── DNA/  <-- Softlinked PacBio raw reads
+    │   └── RNA/  <-- Softlinked Illumina RNA-seq reads (Serum and BHI)
+    ├── reference/
+    │   └──CP014529_chromosome.fasta
+    └── trimmed_data/ <-- Softlinked trimmed Illumina RNA-seq reads
+```
 
 ***
 
