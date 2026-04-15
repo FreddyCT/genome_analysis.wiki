@@ -57,10 +57,10 @@ Purpose: Remove adapters/Trim and crop data<br>
 
 > Deadline 28/4 Assembly Evaluation and annotation<br>
 * **Assembly Evaluation<br>**
-Software: QUAST and MUMmerplot $${\color{lightgreen}DONE}$$ <br>
-Input: Assembled .fasta and reference genome .fasta<br>
-Output: Statistics report (quast) and dot-plot (mummerplot)<br>
-Time: QUAST ~15m (1 core), MUMmerplot ~5min(1 core)<br>
+Software: QUAST and MUMmerplot and BUSCO $${\color{lightgreen}DONE}$$ <br>
+Input: Assembled .fasta and/or reference genome .fasta<br>
+Output: Statistics report (quast/busco) and dot-plot (mummerplot)<br>
+Time: QUAST ~15m (1 core), MUMmerplot ~5min(1 core), BUSCO ~5min<br>
 Purpose: Assess how good the assembly is<br>
 
 * **Annotation <br>**
