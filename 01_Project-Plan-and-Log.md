@@ -156,6 +156,10 @@ ln -s /proj/uppmax2026-1-61/nobackup/chiki/trimmed_data/ \
 
 #### 2026-04-17
 * Ran 08_synteny.sh (job 4938010). Downloaded Artemis Comparison Tool (ACT) for synteny comparison and copied over files to own computer to run locally.
+* Chosen closely related genom. Use case for example distinguising core vs accesory genome structures and identify rearrangements such as inversions and translocations. Aus0004 is also a VRE and was isolated from the bloodstream, [hospital-related](https://www.kegg.jp/kegg-bin/show_organism?org=T01772).
+``` 
+https://www.ncbi.nlm.nih.gov/nuccore/CP003351.2 
+```
 ```
 scp chiki@pelle.uppmax.uu.se:~/genome_analysis/analyses/02_assembly/canu/efaecium_e745.contigs.fasta .
 scp chiki@pelle.uppmax.uu.se:~/genome_analysis/data/reference/Aus0004.fasta .
