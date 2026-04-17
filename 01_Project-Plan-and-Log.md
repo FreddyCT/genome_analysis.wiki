@@ -79,7 +79,7 @@ Time: - fast <br>
 Purpose: Identify genomic rearrangements, indels<br>
 
 * **RNA-mapping<br>**
-Software: BWA + SAMtools<br>
+Software: BWA + SAMtools $${\color{lightgreen}DONE}$$ <br>
 Input: Assembled .fasta from PROKKA + trimmed RNA-seq .fastq.gz (Serum + BHI)<br>
 Output: Sorted .bam files<br>
 Time: Paired-end reads ~ 30min (1 core), Single reads ~15min (1 core)<br>
