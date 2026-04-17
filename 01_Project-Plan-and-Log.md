@@ -165,3 +165,4 @@ scp chiki@pelle.uppmax.uu.se:~/genome_analysis/analyses/02_assembly/canu/efaeciu
 scp chiki@pelle.uppmax.uu.se:~/genome_analysis/data/reference/Aus0004.fasta .
 scp chiki@pelle.uppmax.uu.se:~/genome_analysis/analyses/05_synteny/e745_vs_Aus0004.blast .
 ```
+* Submitted 09_rna_mapping.sh (job 4938814) for rna mapping, output will be in nobackup.
