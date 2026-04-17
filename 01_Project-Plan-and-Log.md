@@ -72,7 +72,7 @@ Purpose: Annotation of genome<br>
 
 > Deadline 11/5 Synteny comparision with closely related genome + RNA-mapping/RNA-seq alignment<br>
 * **Synteny<br>**
-Software: BLAST, Artemis Comparision Tool (ACT) (Find related genome > BLAST to compare assembled genome + related genome > ACT)<br>
+Software: BLAST, Artemis Comparision Tool to visualize (ACT) $${\color{lightgreen}DONE}$$ <br>
 Input: Assembled and closely related genome .fasta<br>
 Output: BLAST comparision file and synteny visualisation in ACT<br>
 Time: - fast <br>
