@@ -151,10 +151,10 @@ ln -s /proj/uppmax2026-1-61/nobackup/chiki/trimmed_data/ \
 ```
 * Submitted 02_qc_trimmed.sh (job 4888999) for qc after trimming
 
-#### 2026-04-15
+### 2026-04-15
 * Decided to also do BUSCO do evaluate genome completeness, 07_busco.sh (job 4911633). 
 
-#### 2026-04-17
+### 2026-04-17
 * Ran 08_synteny.sh (job 4938010). Downloaded Artemis Comparison Tool (ACT) for synteny comparison and copied over files to own computer to run locally.
 * Chosen closely related genom. Use case for example distinguising core vs accesory genome structures and identify rearrangements such as inversions and translocations. Aus0004 is also a VRE and was isolated from the bloodstream, [hospital-related](https://www.kegg.jp/kegg-bin/show_organism?org=T01772).
 ``` 
