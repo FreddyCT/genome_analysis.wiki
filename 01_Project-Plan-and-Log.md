@@ -157,7 +157,7 @@ ln -s /proj/uppmax2026-1-61/nobackup/chiki/trimmed_data/ \
 #### 2026-04-17
 * Ran 08_synteny.sh (job 4938010). Downloaded Artemis Comparison Tool (ACT) for synteny comparison and copied over files to own computer to run locally.
 ```
-scp chiki@pelle.uppmax.uu.se:~/genome_analysis/analyses/02_assembly/canu/efaecium_e745.contigs.fasta ~/Desktop/
-scp chiki@pelle.uppmax.uu.se:~/genome_analysis/data/reference/Aus0004.fasta ~/Desktop/
-scp chiki@pelle.uppmax.uu.se:~/genome_analysis/analyses/05_synteny/e745_vs_Aus0004.blast ~/Desktop/
+scp chiki@pelle.uppmax.uu.se:~/genome_analysis/analyses/02_assembly/canu/efaecium_e745.contigs.fasta .
+scp chiki@pelle.uppmax.uu.se:~/genome_analysis/data/reference/Aus0004.fasta .
+scp chiki@pelle.uppmax.uu.se:~/genome_analysis/analyses/05_synteny/e745_vs_Aus0004.blast .
 ```
