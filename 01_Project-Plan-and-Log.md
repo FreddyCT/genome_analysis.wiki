@@ -166,3 +166,9 @@ scp chiki@pelle.uppmax.uu.se:~/genome_analysis/data/reference/Aus0004.fasta .
 scp chiki@pelle.uppmax.uu.se:~/genome_analysis/analyses/05_synteny/e745_vs_Aus0004.blast .
 ```
 * Submitted 09_rna_mapping.sh (job 4938814) for rna mapping, output will be in nobackup.
+* Created symbolic links for .bam and .bam.bai files, found in ~/genome_analysis/data/bam_files/
+* Note: Visualize reads mapped to the genome with Integrated Genome Viewer (IGV).
+```
+ln -s /proj/uppmax2026-1-61/nobackup/chiki/rna_mapping/*.bam /home/chiki/genome_analysis/data/bam_files/
+ln -s /proj/uppmax2026-1-61/nobackup/chiki/rna_mapping/*.bam.bai /home/chiki/genome_analysis/data/bam_files/
+```
