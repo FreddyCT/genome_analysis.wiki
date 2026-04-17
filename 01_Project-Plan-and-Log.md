@@ -172,3 +172,10 @@ scp chiki@pelle.uppmax.uu.se:~/genome_analysis/analyses/05_synteny/e745_vs_Aus00
 ln -s /proj/uppmax2026-1-61/nobackup/chiki/rna_mapping/*.bam /home/chiki/genome_analysis/data/bam_files/
 ln -s /proj/uppmax2026-1-61/nobackup/chiki/rna_mapping/*.bam.bai /home/chiki/genome_analysis/data/bam_files/
 ```
+* Cleaned nucleotide sequence in file efaecium_e745.gff to prepare for HTSeq.
+```
+grep -n "##FASTA" ~/genome_analysis/analyses/04_annotation/efaecium_e745.gff
+Output: 3200:##FASTA
+head -n 3199 ~/genome_analysis/analyses/04_annotation/efaecium_e745.gff \
+    > ~/genome_analysis/analyses/04_annotation/efaecium_e745_clean.gff
+```
