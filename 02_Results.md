@@ -65,15 +65,16 @@ Only used reference (CP014529) when running QUAST hence total length is larger (
 The MUMmerplot shows the assembled chromosome (tig00000001) aligning to the reference chromosome (CP014529) in two diagonal segments (purple lines). Possible rearrangement at 1,400,000 bp. Overall high quality assembly.
 
 #### BUSCO
-WIP
+Ran against the enterococcus_odb12 lineage dataset. 
+98.3% complete BUSCOs with 98.1% single copies, core genes are present once. Very low duplicated (0.2%) or missing genes (0.9%) and low fragmentation (0.8%). Indication of excellent assembly from the PacBio seq.
 
 ---
 
 #### Quality Check FastQC (MultiQC) Raw Reads
-WIP
+WIP (with adapters)(phred)
 
 #### Quality Check FastQC (MultiQC) Trimmed Reads
-WIP
+WIP (without adapters)(phred)
 
 --- 
 
@@ -81,6 +82,15 @@ WIP
 WIP
 
 ---
+
 #### RNA-Mapping (Using IGV)
 WIP
+
 ---
+
+#### HTseq (Counting)
+WIP
+
+---
+
+### DeSeq2 (DE)
