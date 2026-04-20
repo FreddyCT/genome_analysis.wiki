@@ -79,7 +79,12 @@ WIP (without adapters)(phred)
 --- 
 
 #### Synteny E745 vs Aus0004 (Using ACT)
-WIP
+<img width="1000" height="700" alt="260419_42000_synteny" src="https://github.com/user-attachments/assets/244a24f5-099f-4a2b-81e6-b25c668fe45c" /> <br>
+
+Showing synteny blocks (red)(regions conserved in same orientation) and inversions (blue)(regions conserved but in inverted orientation).
+
+<img width="600" height="150" alt="260419_purine_biosynthesis" src="https://github.com/user-attachments/assets/47404c57-6bd1-4cac-b330-a245fec9ecba" /> <br>
+Also found purine (purD was a gene reported in the paper that was essential for serum survival) biosynthesis also present in Aus0004 so the genes might be preserved across hospital associated *E. faecium* strains 
 
 ---
 
