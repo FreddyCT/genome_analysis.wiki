@@ -179,3 +179,14 @@ Output: 3200:##FASTA
 head -n 3199 ~/genome_analysis/analyses/04_annotation/efaecium_e745.gff \
     > ~/genome_analysis/analyses/04_annotation/efaecium_e745_clean.gff
 ```
+
+### 2026-04-20
+
+* Ran 3 different runs on one sample (ERR1797969) to determine which parameter for --stranded reverse / no / yes to use
+```
+grep "__no_feature" ~/genome_analysis/analyses/07_counting/ERR1797969_counts_stranded.txt -> __no_feature 12625098
+grep "__no_feature" ~/genome_analysis/analyses/07_counting/ERR1797969_counts_unstranded.txt -> __no_feature 4158378
+grep "__no_feature" ~/genome_analysis/analyses/07_counting/ERR1797969_counts_stranded.txt -> __no_feature 4251463
+```
+* Will run --stranded no since it gave the least amount.
+* 4158378/26412206 = ~16% are not assigned to any CDS for sample ERR1797969
