@@ -182,7 +182,7 @@ head -n 3199 ~/genome_analysis/analyses/04_annotation/efaecium_e745.gff \
 
 ### 2026-04-20
 
-* Ran 3 different runs on one sample (ERR1797969) to determine which parameter for --stranded reverse / no / yes to use
+* Ran 3 different runs on one sample (ERR1797969) to determine which parameter for --stranded reverse / no / yes to use in HTSeq script
 ```
 grep "__no_feature" ~/genome_analysis/analyses/07_counting/ERR1797969_counts_stranded.txt -> __no_feature 12625098
 grep "__no_feature" ~/genome_analysis/analyses/07_counting/ERR1797969_counts_unstranded.txt -> __no_feature 4158378
