@@ -190,3 +190,4 @@ grep "__no_feature" ~/genome_analysis/analyses/07_counting/ERR1797969_counts_str
 ```
 * Will run --stranded no since it gave the least amount.
 * 4158378/26412206 = ~16% are not assigned to any CDS for sample ERR1797969
+* Updated results page and messed around with ACT
