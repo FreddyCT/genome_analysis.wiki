@@ -188,6 +188,6 @@ grep "__no_feature" ~/genome_analysis/analyses/07_counting/ERR1797969_counts_str
 grep "__no_feature" ~/genome_analysis/analyses/07_counting/ERR1797969_counts_unstranded.txt -> __no_feature 4158378
 grep "__no_feature" ~/genome_analysis/analyses/07_counting/ERR1797969_counts_stranded.txt -> __no_feature 4251463
 ```
-* Will run --stranded no since it gave the least amount.
+* Will run --stranded yes since no/yes gives about same amount but --stranded yes is more biologically correct (the reads match the gene strand). --stranded no can inflate counts on some reads
 * 4158378/26412206 = ~16% are not assigned to any CDS for sample ERR1797969
 * Updated results page and messed around with ACT
