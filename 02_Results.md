@@ -89,7 +89,9 @@ Also found purine (purD was a gene reported in the paper that was essential for 
 ---
 
 #### RNA-Mapping (Using IGV)
-WIP
+<img width="1505" height="849" alt="manY_2" src="https://github.com/user-attachments/assets/f7f44b69-cf1c-4a12-a3cf-91d738248421" />
+<img width="1505" height="849" alt="purD" src="https://github.com/user-attachments/assets/1c1f6301-32d6-4e22-b595-19d942b7ff89" />
+
 
 ---
 
