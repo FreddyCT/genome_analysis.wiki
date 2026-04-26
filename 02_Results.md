@@ -107,8 +107,8 @@ Also found purine (purD was a gene reported in the paper that was essential for 
 | ERR1797974 | BHI      | 12,544,127    | 10,305,730     | 82.1%    | 950,249       | 972,797        |
 
 **Summary:**
-If you look at the serum vs BHI samples you can see there is a lower gene assignment rate in the serum samples (60% vs 80%). Serum samples also has a higher no-feature rate compared to BHI (4.5m vs 1m). This difference might be because HTSeq was run on mapping coding sequences only to the predicted coding sequences from Prokka. The higher no-feature rate in serum might be because of transcriptional activity in non-coding regions under stress conditions, such as regulatory small RNAs (sRNAs) that regulate gene expression. 
+If you look at the serum vs BHI samples you can see there is a lower gene assignment rate in the serum samples (60% vs 80%). Serum samples also has a higher no-feature rate compared to BHI (4.5m vs 1m). This difference might be because HTSeq was run on mapping coding sequences only to the predicted coding sequences from Prokka. The higher no-feature rate in serum might be because of transcriptional activity in non-coding regions under stress conditions, such as regulatory small RNAs (sRNAs) that regulate gene expression. The counts for annotated genes is high and consistent across the replicates so should ok for DE analysis.
 
 ---
 
-### DeSeq2 (DE)
+### DESeq2 (DE)
