@@ -112,3 +112,10 @@ If you look at the serum vs BHI samples you can see there is a lower gene assign
 ---
 
 ### DESeq2 (DE)
+```
+Total significant DE genes: 1221
+Upregulated in serum:       626 
+Downregulated in serum:     595 
+Paper reports:              860 significant DE genes
+´´´
+Using the same significance criteria as the paper did (padj < 0.001 and fold-change > 2) I got significant DE genes. Where 626 genes were upregulated in serum and 595 downregulated in serum. The difference may be explained by different sequencing data used (I only used long-reads), different assemblers and preprocessing of the data compared to the paper. More importantly than quantification of significant DE genes is the qualitative aspect of finding the purine biosynthesis cluster among the upregulated genes in serum.
