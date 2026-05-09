@@ -89,10 +89,11 @@ Also found purine (purD was a gene reported in the paper that was essential for 
 ---
 
 #### RNA-Mapping (Using IGV)
-<img width="1505" height="849" alt="manY_2" src="https://github.com/user-attachments/assets/f7f44b69-cf1c-4a12-a3cf-91d738248421" />
-<img width="1505" height="849" alt="purD" src="https://github.com/user-attachments/assets/1c1f6301-32d6-4e22-b595-19d942b7ff89" />
+<img width="705" height="449" alt="manY_2" src="https://github.com/user-attachments/assets/f7f44b69-cf1c-4a12-a3cf-91d738248421" />
+<img width="705" height="449" alt="purD" src="https://github.com/user-attachments/assets/1c1f6301-32d6-4e22-b595-19d942b7ff89" />
 
 Sanity check of reads mapping to genome. Also noticed that sorA_1 is misannotated. Should be manY_2 (gene that was reported in paper). Used BLAST of the manY_2 sequence against my genome and found that it matched sorA_1 to a 100%.
+
 ---
 
 #### HTseq (Counting)
@@ -130,5 +131,5 @@ Using the same significance criteria as the paper did (padj < 0.001 and fold-cha
 
 Volcano plot shows some of the essential genes reported in the paper such as the purine biosynthesis cluster, pyrK_2 gene and the manY_2 (sorA_1) gene. It is in line with the results that manY_2 transcription is not showing a significant difference in the two conditions after reviewing the papers result of RNA seq DE gene list. This shows that a gene can be essential for growth in a specific condition without being upregulated. In this case E.faecium requires the manY_2 gene for survival in serum even if the expression levels are relativly same in the two conditions. At the same time it also shows how complementary analysis such as TN-seq are necessary to explain biological important mechanisms.
 
-<img width="2400" height="3600" alt="heatmap_top50" src="https://github.com/user-attachments/assets/79e68da8-a32d-475c-bc5b-4b138eee7968" />
+<img width="600" height="500" alt="heatmap_top50" src="https://github.com/user-attachments/assets/79e68da8-a32d-475c-bc5b-4b138eee7968" />
 Heatmap of top 50 most differential expressed genes. Shows complete separation between the two conditions. ((Maybe look into the different genes and try to explain why the genes are up/down regulated in serum, WIP))
