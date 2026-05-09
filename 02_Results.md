@@ -92,7 +92,7 @@ Also found purine (purD was a gene reported in the paper that was essential for 
 <img width="1505" height="849" alt="manY_2" src="https://github.com/user-attachments/assets/f7f44b69-cf1c-4a12-a3cf-91d738248421" />
 <img width="1505" height="849" alt="purD" src="https://github.com/user-attachments/assets/1c1f6301-32d6-4e22-b595-19d942b7ff89" />
 
-
+Sanity check of reads mapping to genome. Also noticed that sorA_1 is misannotated. Should be manY_2 (gene that was reported in paper). Used BLAST of the manY_2 sequence against my genome and found that it matched sorA_1 to a 100%.
 ---
 
 #### HTseq (Counting)
@@ -127,3 +127,5 @@ Paper reports:              860 significant DE genes
 Using the same significance criteria as the paper did (padj < 0.001 and fold-change > 2) I got significant DE genes. Where 626 genes were upregulated in serum and 595 downregulated in serum. The difference may be explained by different sequencing data used (I only used long-reads), different assemblers and preprocessing of the data compared to the paper. More importantly than quantification of significant DE genes is the qualitative aspect of finding the purine biosynthesis cluster among the upregulated genes in serum.
 
 <img width="600" height="500" alt="volcano_plot" src="https://github.com/user-attachments/assets/295302d0-2163-493c-a25a-d4013d67b83f" />
+
+Volcano plot shows some of the essential genes reported in the paper such as the purine biosynthesis cluster, pyrK_2 gene and the manY_2 (sorA_1) gene. It is in line with the results that manY_2 transcription is not showing a significant difference in the two conditions after reviewing the papers result of RNA seq DE gene list. This shows that a gene can be essential for growth in a specific condition without being upregulated. In this case E.faecium requires the manY_2 gene for survival in serum even if the expression levels are relativly same in the two conditions. At the same time it also shows how complementary analysis such as TN-seq are necessary to explain biological important mechanisms.
