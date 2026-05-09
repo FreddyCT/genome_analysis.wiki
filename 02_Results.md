@@ -113,7 +113,7 @@ If you look at the serum vs BHI samples you can see there is a lower gene assign
 
 ### DESeq2 (DE)
 
-<img width="2100" height="1500" alt="PCA_plot" src="https://github.com/user-attachments/assets/f585fdc6-af95-4831-904c-ff174e21a886" />
+<img width="600" height="800" alt="PCA_plot" src="https://github.com/user-attachments/assets/f585fdc6-af95-4831-904c-ff174e21a886" />
 
 PCA plot shows complete cluster separation between the two conditions, and this explains 100% of the variance (PC1). PC2 explaining 0% of the variance means that the replicates are of high quality (very similar results). 
 
@@ -126,4 +126,4 @@ Paper reports:              860 significant DE genes
 
 Using the same significance criteria as the paper did (padj < 0.001 and fold-change > 2) I got significant DE genes. Where 626 genes were upregulated in serum and 595 downregulated in serum. The difference may be explained by different sequencing data used (I only used long-reads), different assemblers and preprocessing of the data compared to the paper. More importantly than quantification of significant DE genes is the qualitative aspect of finding the purine biosynthesis cluster among the upregulated genes in serum.
 
-<img width="2700" height="2100" alt="volcano_plot" src="https://github.com/user-attachments/assets/295302d0-2163-493c-a25a-d4013d67b83f" />
+<img width="600" height="800" alt="volcano_plot" src="https://github.com/user-attachments/assets/295302d0-2163-493c-a25a-d4013d67b83f" />
