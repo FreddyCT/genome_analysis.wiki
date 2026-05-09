@@ -239,3 +239,7 @@ manY_2  AENJPLPP_02033  30.660  212     139     5       29      237     28      
 manY_2  AENJPLPP_02715  25.616  203     147     2       42      243     2       201     3.98e-19        80.1
 manY_2  AENJPLPP_00292  21.519  237     172     6       28      254     34      266     2.61e-07        47.0
 ```
+
+### 2026-05-10
+
+Did deseq2 and updated wiki results page. Will move discussion text to discussion wiki page after finishing results page.
