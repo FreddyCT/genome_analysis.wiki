@@ -71,18 +71,31 @@ Ran against the enterococcus_odb12 lineage dataset.
 ---
 
 #### Quality Check FastQC (MultiQC) Raw Reads
-<img width="800" height="533" alt="fastqc_adapter_content_plot" src="https://github.com/user-attachments/assets/3e2085f0-9c9e-487e-8df1-91fed77c827e" />
+<img width="800" height="533" alt="fastqc_adapter_content_plot" src="https://github.com/user-attachments/assets/3e2085f0-9c9e-487e-8df1-91fed77c827e" /><br>
 All sequences show TruSeq3 adapter content steadily increasing to about 35-45% at 90 bp.
 
-<img width="800" height="533" alt="fastqc_per_base_sequence_quality_plot" src="https://github.com/user-attachments/assets/9d7eed08-4ffc-4b4b-a3ff-b8bdd50cbf95" />
+<img width="800" height="533" alt="fastqc_per_base_sequence_quality_plot" src="https://github.com/user-attachments/assets/9d7eed08-4ffc-4b4b-a3ff-b8bdd50cbf95" /> <br>
 Raw reads show a slight decline at the end of the read (3'-end) but reported a mean Phred score >Q30.
 
 #### Quality Check FastQC (MultiQC) Trimmed Reads
-<img width="800" height="533" alt="fastqc_adapter_content_plot(1)" src="https://github.com/user-attachments/assets/7fe4bf47-67dd-471f-9e05-49b5bef5f304" />
+<img width="800" height="533" alt="fastqc_adapter_content_plot(1)" src="https://github.com/user-attachments/assets/7fe4bf47-67dd-471f-9e05-49b5bef5f304" /><br>
 After trimming adapter content dropped to < 3% across the positions in all samples and trimming is succesful. Adapter trimming could have been done more aggressively but 2-3% of adapter signal should be negliable in downstream analyses. Trimming it more aggressive could remove real data which would then affect downstream analyses.
 
-<img width="800" height="533" alt="fastqc_per_base_sequence_quality_plot(1)" src="https://github.com/user-attachments/assets/0492374e-6a6d-4ce3-ba06-7e624418f3b7" />
+<img width="800" height="533" alt="fastqc_per_base_sequence_quality_plot(1)" src="https://github.com/user-attachments/assets/0492374e-6a6d-4ce3-ba06-7e624418f3b7" /><br>
 Trimming the adapter improved the slight decline at the end of the read while containing the high mean Phred score of >Q30.
+
+<br>
+
+| Sample | Raw Reads (PE) | Trimmed Reads (PE) | Retention (%) |
+|---|---:|---:|---:|
+| ERR1797969 | 25.9M | 13.2M | 51.0 |
+| ERR1797970 | 26.6M | 14.8M | 55.6 |
+| ERR1797971 | 27.6M | 14.2M | 51.4 |
+| ERR1797972 | 27.1M | 13.9M | 51.3 |
+| ERR1797973 | 24.0M | 13.8M | 57.5 |
+| ERR1797974 | 23.2M | 12.5M | 53.9 |
+<br>
+Raw reads contained 23.2 - 27.6M reads per sample. After trimming 12.5 - 14.8M reads were retained which corresponds to 51 - 58% read retention across the samples.
 
 --- 
 
