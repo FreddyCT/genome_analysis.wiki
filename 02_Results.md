@@ -71,10 +71,18 @@ Ran against the enterococcus_odb12 lineage dataset.
 ---
 
 #### Quality Check FastQC (MultiQC) Raw Reads
-WIP (with adapters)(phred)
+<img width="800" height="533" alt="fastqc_adapter_content_plot" src="https://github.com/user-attachments/assets/3e2085f0-9c9e-487e-8df1-91fed77c827e" />
+All sequences show TruSeq3 adapter content steadily increasing to about 35-45% at 90 bp.
+
+<img width="800" height="533" alt="fastqc_per_base_sequence_quality_plot" src="https://github.com/user-attachments/assets/9d7eed08-4ffc-4b4b-a3ff-b8bdd50cbf95" />
+Raw reads show a slight decline at the end of the read (3'-end) but reported a mean Phred score >Q30.
 
 #### Quality Check FastQC (MultiQC) Trimmed Reads
-WIP (without adapters)(phred)
+<img width="800" height="533" alt="fastqc_adapter_content_plot(1)" src="https://github.com/user-attachments/assets/7fe4bf47-67dd-471f-9e05-49b5bef5f304" />
+After trimming adapter content dropped to < 3% across the positions in all samples and trimming is succesful. Adapter trimming could have been done more aggressively but 2-3% of adapter signal should be negliable in downstream analyses. Trimming it more aggressive could remove real data which would then affect downstream analyses.
+
+<img width="800" height="533" alt="fastqc_per_base_sequence_quality_plot(1)" src="https://github.com/user-attachments/assets/0492374e-6a6d-4ce3-ba06-7e624418f3b7" />
+Trimming the adapter improved the slight decline at the end of the read while containing the high mean Phred score of >Q30.
 
 --- 
 
