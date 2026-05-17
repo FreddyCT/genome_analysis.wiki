@@ -176,7 +176,7 @@ Paper reports:              860 significant DE genes
 
 <img width="500" height="500" alt="heatmap_top50" src="https://github.com/user-attachments/assets/79e68da8-a32d-475c-bc5b-4b138eee7968" /> <br>
 
-**Discussion:** Heatmap of top 50 most differential expressed genes. Shows complete separation between the two conditions. ((Maybe look into the different genes and try to explain why the genes are up/down regulated in serum))
+**Discussion:** Heatmap of top 50 most differential expressed genes. First 3 samples (left) are from serum condition and last 3 samples (right) are from BHI condition. Heatmap shows complete separation between the two conditions. Some of the purine genes can be observed in serum samples that are upregulated. 
 
 <img width="600" height="500" alt="Rplot" src="https://github.com/user-attachments/assets/f971ca3a-cc88-4f32-ab65-04d8879d4376" />
 
