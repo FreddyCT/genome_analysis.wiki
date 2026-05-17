@@ -89,14 +89,14 @@ Note to self: Can use IGV to check if reads pile up on genes as expected as a sa
 
 > Deadline 19/5 Read Counting + Differential Expression<br>
 * **Read Counting (**Overnight run if paired-end reads(obs check meta-data**)<br>**
-Software: HTSeq<br> $${\color{lightgreen}DONE}$$ <br>
+Software: HTSeq $${\color{lightgreen}DONE}$$ <br>
 Input: Sorted .bam files + Prokka .gff annotation<br>
 Output: .txt count table<br>
 Time: Paired-end ~2-7 h(1 core), single read ~10min (1 core)<br>
 Purpose: How many reads map to different genomic features (i. e. genes)<br>
 
 * **Differential Expression (DE)<br>**
-Software: DESeq2 (R)<br> $${\color{lightgreen}DONE}$$ <br>
+Software: DESeq2 (R) $${\color{lightgreen}DONE}$$ <br>
 Input: .txt count table + sample meta data<br>
 Output: plots, DE gene table .csv<br>
 Time: - 
