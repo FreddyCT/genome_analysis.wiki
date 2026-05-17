@@ -13,7 +13,7 @@
 | Mean read length (bp) | 5,295 | 8,076 |
 | Maximum read length (bp) | 23,199 | 16,805 |
 
-**Discussion:** Sequencing produced 100836 raw reads totaling 533813323 bps with an estimaed coverage of 178x coverage and a N50 of 6915 bp. After correction/trimming with Canu number of reads reduced to 12659 reads totaling 102240457 bps with an estimated coverage of 34x and a increased N50 of 8259 bp. Correction/Trimming removed many noisy reads and N50 increased resulting in a higher quality dataset
+**Discussion:** Sequencing produced 100836 raw reads totaling 533,813,323 bps with an estimaed coverage of 178x coverage and a N50 of 6915 bp. After correction/trimming with Canu number of reads reduced to 12659 reads totaling 102,240,457 bps with an estimated coverage of 34x and a increased N50 of 8259 bp. Correction/Trimming removed many noisy reads and N50 increased resulting in a higher quality dataset
 
 ---
 
@@ -35,10 +35,12 @@ grep ">" ~/genome_analysis/analyses/02_assembly/canu/efaecium_e745.contigs.fasta
 | tig00000009 | 16483      | 18    | no     | no     | yes      | 2500–11818     |
 
 **Discussion:** 
-Result from assembly (Canu) generated 9 sequences containing 8 primary contigs and 1 bubble contig. The paper reported 7 contigs (6 complete plasmids seq and 1 chromosome seq) resulting in Canu generating 1 extra contig if not counting the 1 bubble contig. Most importantly a sequence of length 2763566 bp was identified nearly mirroring the chromosomal sequence the paper reported of 2765010 bp. Chromosome assembly is more important for DE analysis because most RNA-seq come from chromosomal genes such as houeskeeping genes, regulatory genes etc.
+Result from assembly (Canu) generated 9 sequences containing 8 primary contigs and 1 bubble contig. The paper reported 7 contigs (6 complete plasmids seq and 1 chromosome seq) resulting in Canu generating 1 extra contig if not counting the 1 bubble contig. Most importantly a sequence of length 2,763,566 bp was identified nearly mirroring the chromosomal sequence the paper reported of 2,765,010 bp. Chromosome assembly is more important for DE analysis because most RNA-seq come from chromosomal genes such as houeskeeping genes, regulatory genes etc.
 
 ---
 ## Assembly Evaluation (QUAST and MUMmerplot)
+
+**Purpose:* Evaluate the assembled genome. Even if Canu reported some metrics it is always good to have more evidence and other metrics reported.
 
 #### QUAST
 
@@ -57,18 +59,17 @@ Mismatches:           3.88 per 100 kbp
 Indels:               4.45 per 100 kbp
 ```
 
-**Summary:**
-Only used reference (CP014529) when running QUAST hence total length is larger (3,135,564 bp vs 2,763,566 bp). To solve could concatenate all ref seq (CP014529–CP014535) but see no reason to why since the chromsome matches the reference length with 99,987%. "Extra" ~370 kbp are the plasmid contigs. Total contigs (9 vs 7 (paper)): tig00000006 is probably an artefact(duplicated region that canu cannot solve) and then we have one extra contig that might be a plasmid that assembled into 2 contigs instead of 1 contig. 
+**Discussion:**
+Reference (CP014529) was used when running QUAST hence total length is larger (3,135,564 bp vs 2,763,566 bp) since plasmids are included. To solve one could concatenate all ref seq (CP014529–CP014535) but will only focus on chromosome for this project. The chromsome matches the reference length with 99,987% and the "extra" ~370 kbp are the plasmid contigs. Zero misasseblies and GC content of 37.79% supports the idea of a high quality chromosomal assembly with no major contamination. 
 
 #### MUMmerplot
 <img width="600" height="600" alt="efaecium_vs_reference" src="https://github.com/user-attachments/assets/e290315f-8747-4f3b-87e5-2e00843c5953" />
 
-**Summary:**
+**Discussion:**
 The MUMmerplot shows the assembled chromosome (tig00000001) aligning to the reference chromosome (CP014529) in two diagonal segments (purple lines). Possible rearrangement at 1,400,000 bp. Overall high quality assembly.
 
 #### BUSCO
-Ran against the enterococcus_odb12 lineage dataset. 
-98.3% complete BUSCOs with 98.1% single copies, core genes are present once. Very low duplicated (0.2%) or missing genes (0.9%) and low fragmentation (0.8%). Indication of excellent assembly from the PacBio seq.
+**Discussion:** Ran against the enterococcus_odb12 lineage dataset. BUSCO are genes expected to be present as single-copy genes in most strains in the enterococcus lineage. 98.3% complete BUSCOs with 98.1% single copies, core genes are present once. Very low duplicated (0.2%) or missing genes (0.9%) and low fragmentation (0.8%). Indication of excellent assembly from the PacBio long-reads.
 
 ---
 
