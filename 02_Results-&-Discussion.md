@@ -71,21 +71,26 @@ The MUMmerplot shows the assembled chromosome (tig00000001) aligning to the refe
 #### BUSCO
 **Discussion:** Ran against the enterococcus_odb12 lineage dataset. BUSCO are genes expected to be present as single-copy genes in most strains in the enterococcus lineage. 98.3% complete BUSCOs with 98.1% single copies, core genes are present once. Very low duplicated (0.2%) or missing genes (0.9%) and low fragmentation (0.8%). Indication of excellent assembly from the PacBio long-reads.
 
+**Overall assembly quality:** Different quality check softwares show support towards a high-quality assembled chromosome indicating a succesful assembly from the PacBio long-reads.
+
 ---
 
 #### Quality Check FastQC (MultiQC) Raw Reads
+
+**Purpose:** RNA-seq reads are trimmed to increase accuracy in downstream analysis. Adapter sequences are trimmed to remove adapter contamination which could affect mapping later on. Noisy, low-quality are also removed for the same reasons.
+
 <img width="800" height="533" alt="fastqc_adapter_content_plot" src="https://github.com/user-attachments/assets/3e2085f0-9c9e-487e-8df1-91fed77c827e" /><br>
-All sequences show TruSeq3 adapter content steadily increasing to about 35-45% at 90 bp.
+**Discussion:** All sequences show TruSeq3 adapter content steadily increasing to about 35-45% at 90 bp, showing adapter contamination which may affect downstream analysis. Goal is to remove this to improve mapping and increase reliability in DE analysis.
 
 <img width="800" height="533" alt="fastqc_per_base_sequence_quality_plot" src="https://github.com/user-attachments/assets/9d7eed08-4ffc-4b4b-a3ff-b8bdd50cbf95" /> <br>
-Raw reads show a slight decline at the end of the read (3'-end) but reported a mean Phred score >Q30.
+**Discussion:** Raw reads show a slight decline at the end of the read (3'-end) but reported a mean Phred score >Q30. 
 
 #### Quality Check FastQC (MultiQC) Trimmed Reads
 <img width="800" height="533" alt="fastqc_adapter_content_plot(1)" src="https://github.com/user-attachments/assets/7fe4bf47-67dd-471f-9e05-49b5bef5f304" /><br>
-After trimming adapter content dropped to < 3% across the positions in all samples and trimming is succesful. Adapter trimming could have been done more aggressively but 2-3% of adapter signal should be negliable in downstream analyses. Trimming it more aggressive could remove real data which would then affect downstream analyses.
+**Dicussion:** After trimming adapter content dropped to < 3% across the positions in all samples and trimming is succesful. Adapter trimming could have been done more aggressively but 2-3% of adapter signal should be negliable in downstream analyses. Trimming it more aggressive could remove real data which would then affect downstream analyses.
 
 <img width="800" height="533" alt="fastqc_per_base_sequence_quality_plot(1)" src="https://github.com/user-attachments/assets/0492374e-6a6d-4ce3-ba06-7e624418f3b7" /><br>
-Trimming the adapter improved the slight decline at the end of the read while containing the high mean Phred score of >Q30.
+**Discussion:** Trimming the adapter improved the slight decline at the end of the read while containing the high mean Phred score of >Q30. Overall trimming has been succesfull. 
 
 <br>
 
@@ -97,8 +102,10 @@ Trimming the adapter improved the slight decline at the end of the read while co
 | ERR1797972 | 27.1M | 13.9M | 51.3 |
 | ERR1797973 | 24.0M | 13.8M | 57.5 |
 | ERR1797974 | 23.2M | 12.5M | 53.9 |
+
 <br>
-Raw reads contained 23.2 - 27.6M reads per sample. After trimming 12.5 - 14.8M reads were retained which corresponds to 51 - 58% read retention across the samples.
+
+**Discussion:** Raw reads contained 23.2 - 27.6M reads per sample. After trimming 12.5 - 14.8M reads were retained which corresponds to 51 - 58% read retention across the samples. Indicates that noisy, low-quality reads has been removed increasing the accuracy for downstream analysis.
 
 --- 
 
