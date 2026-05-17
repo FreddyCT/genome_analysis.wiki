@@ -1,17 +1,19 @@
 ## Assembly (Canu)
 
-#### Count contigs
-```bash
-grep -c ">" ~/genome_analysis/analyses/02_assembly/canu/efaecium_e745.contigs.fasta
-```
+**Purpose:** Purpose of assembly is to reconstruct the genome of _E. faecium_ to then be able to use the reconstructed genome for downstream analyses.
 
-**Output:**
-```
-9
-```
+### Assembly Read Statistics
 
-**Summary:**  
-Result from assembly (Canu) gave **9 contigs**, while the paper reported **7 contigs** (6 complete plasmids seq and 1 chromosome seq).
+| Metric | Raw Reads | Corrected/Trimmed Reads |
+|---|---:|---:|
+| Number of reads | 100,836 | 12,659 |
+| Total bases (bp) | 533,813,323 | 102,240,457 |
+| Estimated coverage | 177.9× | 34.1× |
+| Read N50 (bp) | 6,915 | 8,259 |
+| Mean read length (bp) | 5,295 | 8,076 |
+| Maximum read length (bp) | 23,199 | 16,805 |
+
+**Discussion:** Sequencing produced 100836 raw reads totaling 533813323 bps with an estimaed coverage of 178x coverage and a N50 of 6915 bp. After correction/trimming with Canu number of reads reduced to 12659 reads totaling 102240457 bps with an estimated coverage of 34x and a increased N50 of 8259 bp. Correction/Trimming removed many noisy reads and N50 increased resulting in a higher quality dataset
 
 ---
 
@@ -32,8 +34,8 @@ grep ">" ~/genome_analysis/analyses/02_assembly/canu/efaecium_e745.contigs.fasta
 | tig00000008 | 24836      | 29    | no     | no     | no       | 0–24836        |
 | tig00000009 | 16483      | 18    | no     | no     | yes      | 2500–11818     |
 
-**Summary:** 
-tig00000001 is clearly the chromosome, paper reports 2,765,010 bp. tig00000006 flagged bubble by Canu, possible artefact.
+**Discussion:** 
+Result from assembly (Canu) generated 9 sequences containing 8 primary contigs and 1 bubble contig. The paper reported 7 contigs (6 complete plasmids seq and 1 chromosome seq) resulting in Canu generating 1 extra contig if not counting the 1 bubble contig. Most importantly a sequence of length 2763566 bp was identified nearly mirroring the chromosomal sequence the paper reported of 2765010 bp. Chromosome assembly is more important for DE analysis because most RNA-seq come from chromosomal genes such as houeskeeping genes, regulatory genes etc.
 
 ---
 ## Assembly Evaluation (QUAST and MUMmerplot)
