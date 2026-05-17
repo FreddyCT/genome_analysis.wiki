@@ -110,12 +110,17 @@ The MUMmerplot shows the assembled chromosome (tig00000001) aligning to the refe
 --- 
 
 #### Synteny E745 vs Aus0004 (Using ACT)
+**Purpose:** Helps confirm syntenic regions between genomes. Identifies structural rearrangements, conserved blocks, what the differences are between the two strains E745 and Aus0004. 
+
 <img width="1000" height="700" alt="260419_42000_synteny" src="https://github.com/user-attachments/assets/244a24f5-099f-4a2b-81e6-b25c668fe45c" /> <br>
 
-Showing synteny blocks (red)(regions conserved in same orientation) and inversions (blue)(regions conserved but in inverted orientation).
+Genome on top is strain E745 and bottom is strain Aus0004.
 
 <img width="600" height="150" alt="260419_purine_biosynthesis" src="https://github.com/user-attachments/assets/47404c57-6bd1-4cac-b330-a245fec9ecba" /> <br>
-Also found purine (purD was a gene reported in the paper that was essential for serum survival) biosynthesis also present in Aus0004 so the genes might be preserved across hospital associated *E. faecium* strains 
+
+**Discussion:** Strain Aus0004 was chosen based on that it was also a hospital strain and would be interesting to see the differences between the strains. Observed strong overall conservation with syntenic regions showing in red blocks and inversions in blue blocks across the chromosome. Red blocks may indicate a shared core genome between the two strain. Observation of large inversions can also be seen, blue blocks, which may indicate accessory genome diversity.
+
+Paper reported genes associated with purine biosynthesis that was found to be essential for serum survival which could also be found in Aus0004 strain. Might be an indication of an essential adaptive pathway contributing to survival in serum in hospital associated *E. faecium* strains.
 
 ---
 
