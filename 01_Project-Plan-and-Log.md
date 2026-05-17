@@ -71,7 +71,7 @@ Time: ~5 min (1 core) <br>
 Purpose: Annotation of genome<br>
 
 > Deadline 11/5 Synteny comparision with closely related genome + RNA-mapping/RNA-seq alignment<br>
-* **Synteny<br>**
+* **Synteny<br>** 
 Software: BLAST, Artemis Comparision Tool to visualize (ACT) $${\color{lightgreen}DONE}$$ <br>
 Input: Assembled and closely related genome .fasta<br>
 Output: BLAST comparision file and synteny visualisation in ACT<br>
@@ -89,14 +89,14 @@ Note to self: Can use IGV to check if reads pile up on genes as expected as a sa
 
 > Deadline 19/5 Read Counting + Differential Expression<br>
 * **Read Counting (**Overnight run if paired-end reads(obs check meta-data**)<br>**
-Software: HTSeq<br>
+Software: HTSeq<br> $${\color{lightgreen}DONE}$$ <br>
 Input: Sorted .bam files + Prokka .gff annotation<br>
 Output: .txt count table<br>
 Time: Paired-end ~2-7 h(1 core), single read ~10min (1 core)<br>
 Purpose: How many reads map to different genomic features (i. e. genes)<br>
 
 * **Differential Expression (DE)<br>**
-Software: DESeq2 (R)<br>
+Software: DESeq2 (R)<br> $${\color{lightgreen}DONE}$$ <br>
 Input: .txt count table + sample meta data<br>
 Output: plots, DE gene table .csv<br>
 Time: - 
@@ -104,11 +104,6 @@ Purpose: Check which genes are significantly more expressed in serum vs BHI<br>
 
 
 > 26/5 Project Presentation <br>
-
-> Extra analyses that are interesting<br>
-If time is available:<br>
-eggNOGmapper: Helps interpret which pathway a gene of interest belongs to<br>
-TN-seq: Answers which genes does _E. faecium E745_ actually need to survive in serum. A upregulated gene that is knocked out could still mean that the bacteria survives. Paper identified pyrK_2, pyrF, purD, purH and manY_2<br>
 
 
 ***
