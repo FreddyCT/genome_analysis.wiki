@@ -137,6 +137,8 @@ Paper reported genes associated with purine biosynthesis that was found to be es
 
 #### HTseq (Counting)
 
+**Purpose:** Counts number of reads associated with a gene which then represents the genes expression level. 
+
 | Sample  | Condition | Total Reads | Assigned to genes | % assigned | No Feature | Ambiguous    |
 |-------------|------------|-------|--------|--------|----------|----------------|
 | ERR1797969 | Serum   | 13,206,103 | 7,926,770     | 60.0%     | 4,251,463       |553,205      |
@@ -146,8 +148,7 @@ Paper reported genes associated with purine biosynthesis that was found to be es
 | ERR1797973 | BHI      | 13,831,750   | 11,369,030     | 82.1%     | 985,856      | 1,136,372     |
 | ERR1797974 | BHI      | 12,544,127    | 10,305,730     | 82.1%    | 950,249       | 972,797        |
 
-**Summary:**
-If you look at the serum vs BHI samples you can see there is a lower gene assignment rate in the serum samples (60% vs 80%). Serum samples also has a higher no-feature rate compared to BHI (4.5m vs 1m). This difference might be because HTSeq was run on mapping coding sequences only to the predicted coding sequences from Prokka. The higher no-feature rate in serum might be because of transcriptional activity in non-coding regions under stress conditions, such as regulatory small RNAs (sRNAs) that regulate gene expression. The counts for annotated genes is high and consistent across the replicates so should ok for DE analysis.
+**Discussion:** Looking at the serum vs BHI samples you observe there is a lower gene assignment rate in the serum samples (60% vs 80%). Serum samples also show a higher no-feature rate compared to BHI (4.5m vs 1m). The higher no-feature rate in serum might be because of transcriptional activity in non-coding regions under stress conditions, such as regulatory small RNAs (sRNAs) that regulate gene expression. The counts for annotated genes is high and consistent across the replicates and should be suitable for DE analysis.
 
 ---
 
