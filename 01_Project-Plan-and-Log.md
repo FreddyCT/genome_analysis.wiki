@@ -238,4 +238,4 @@ manY_2  AENJPLPP_00292  21.519  237     172     6       28      254     34      
 
 ### 2026-05-10
 
-Did deseq2 and updated wiki results page. Will move discussion text to discussion wiki page after finishing results page.
+Did deseq2 and updated wiki results page.
