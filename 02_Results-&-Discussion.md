@@ -131,6 +131,16 @@ Paper reported genes associated with purine biosynthesis that was found to be es
 <img width="705" height="449" alt="manY_2" src="https://github.com/user-attachments/assets/f7f44b69-cf1c-4a12-a3cf-91d738248421" />
 <img width="705" height="449" alt="purD" src="https://github.com/user-attachments/assets/1c1f6301-32d6-4e22-b595-19d942b7ff89" />
 
+| Sample ID | % Mapped | % Properly Paired |
+|---|---:|---:|
+| ERR1797969 | 98.23% | 96.03% |
+| ERR1797970 | 98.33% | 96.19% |
+| ERR1797971 | 98.27% | 96.35% |
+| ERR1797972 | 98.56% | 96.71% |
+| ERR1797973 | 98.63% | 96.79% |
+| ERR1797974 | 98.61% | 96.79% |
+
+
 **Discussion:** Visualization mainly used for a sanity check to see if reads maps to genome. Genes reported as essential in the paper was identified and observed a misannotation of essential gene manY_2, which was annotated as sorA_1. BLAST was used to identify manY_2 by looking up manY_2 sequence and BLASTed against the assembled genome and found to be a 100% match to misannotated sorA_1. All samples achieved a mapping rate of above 98% and properly paired rates of above 96% confirming that the assembled genome and the trimmed RNA-seq reads are of sufficient quality for DE analysis.
 
 ---
