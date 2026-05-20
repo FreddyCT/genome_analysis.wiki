@@ -66,7 +66,7 @@ Reference (CP014529) was used when running QUAST hence total length is larger (3
 <img width="600" height="600" alt="efaecium_vs_reference" src="https://github.com/user-attachments/assets/e290315f-8747-4f3b-87e5-2e00843c5953" />
 
 **Discussion:**
-The MUMmerplot shows the assembled chromosome (tig00000001) aligning to the reference chromosome (CP014529) in two diagonal segments (purple lines). Possible rearrangement at 1,400,000 bp or most likely because of different start positions. Bacterial chromosomes are circular so if the reference genome starts at another position and the assembled genome on another position then it makes sense that there are two diagonals. Overall the assembly from PacBio long reads are of high quality.
+The MUMmerplot shows the assembled chromosome (tig00000001) aligning to the reference chromosome (CP014529) in two diagonal segments (purple lines). Possible rearrangement at 1,400,000 bp or most likely because of different start positions when comparing. Bacterial chromosomes are circular so if the reference genome starts at another position and the assembled genome on another position then it makes sense that there are two diagonals. Overall the assembly from PacBio long reads are of high quality.
 
 #### BUSCO
 **Discussion:** Ran against the enterococcus_odb12 lineage dataset. BUSCO are genes expected to be present as single-copy genes in most strains in the enterococcus lineage. 98.3% complete BUSCOs with 98.1% single copies, core genes are present once. Very low duplicated (0.2%) or missing genes (0.9%) and low fragmentation (0.8%). Indication of excellent assembly from the PacBio long-reads.
