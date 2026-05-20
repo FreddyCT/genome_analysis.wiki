@@ -126,12 +126,12 @@ Paper reported genes associated with purine biosynthesis that was found to be es
 
 #### RNA-Mapping (Using IGV)
 
-**Purpose:** Find which genes are active in the two different conditions by mapping RNA-seq reads to the assembled genome. 
+**Purpose:** Find which genes are upregulated/downregulated in the two different conditions by mapping RNA-seq reads to the assembled genome. 
 
 <img width="705" height="449" alt="manY_2" src="https://github.com/user-attachments/assets/f7f44b69-cf1c-4a12-a3cf-91d738248421" />
 <img width="705" height="449" alt="purD" src="https://github.com/user-attachments/assets/1c1f6301-32d6-4e22-b595-19d942b7ff89" />
 
-**Discussion:** Visualization mainly used for a sanity check to see if reads maps to genome. Genes reported as essential in the paper was identified and observed a misannotation of essential gene manY_2, which was annotated as sorA_1. BLAST was used to identify manY_2 by looking up manY_2 sequence and BLASTed against the assembled genome and found to be a 100% match to misannotated sorA_1.
+**Discussion:** Visualization mainly used for a sanity check to see if reads maps to genome. Genes reported as essential in the paper was identified and observed a misannotation of essential gene manY_2, which was annotated as sorA_1. BLAST was used to identify manY_2 by looking up manY_2 sequence and BLASTed against the assembled genome and found to be a 100% match to misannotated sorA_1. All samples achieved a mapping rate of above 98% confirming that the assembled genome and the trimmed RNA-seq reads are of sufficient quality for DE analysis.
 
 ---
 
