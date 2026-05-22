@@ -191,3 +191,7 @@ Paper reports:              860 significant DE genes
 <img width="600" height="500" alt="Rplot" src="https://github.com/user-attachments/assets/f971ca3a-cc88-4f32-ab65-04d8879d4376" />
 
 **Discussion:** Volcano plot shows some of the essential genes reported in the paper such as the purine biosynthesis cluster, pyrK_2 gene and the manY_2 (sorA_1) gene. It is in line with the results that manY_2 transcription is not showing a significant difference in the two conditions after reviewing the papers result of RNA seq DE gene list. This shows that a gene can be essential for growth in a specific condition without being upregulated. In this case _E. faecium_ requires the manY_2 gene for survival in serum even if the expression levels are relativly same in the two conditions. At the same time it also shows how complementary analysis such as TN-seq are necessary to explain biological important mechanisms.
+
+**Overall conclusion:** Results are broadly consistent with paper's findings. Quantitative difference between total significant DE genes from the project and paper's findings due to different assemblers and preprocessing of the data. The purine biosynthesis is one of the main causes for the _E. faecium E745_ survival in blood and as such a possible target for novel antibiotics. 
+
+
